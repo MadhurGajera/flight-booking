@@ -1,0 +1,15 @@
+SKYVORA Version 3
+
+Implemented:
+- QR amount synchronized with final payable amount
+- SQLite database connection standardized
+- Removed incorrect MySQL database configuration
+- Booking schema prepared for booking_id support
+- My Bookings remains user-specific using CURRENT_USER_EMAIL
+- Cancellation support retained
+
+Recommended next phase:
+- OTP login
+- Email verification
+- Real flight API provider integration
+- Admin dashboard

@@ -1,0 +1,22 @@
+[
+    {
+        "email": "JAGRUT123@gmail.com",
+        "password": "$2b$12$B7hDMt4WYAv37mJKEBXxQ.2t.LRfy4fU96VMezhD/Npq0iikYdXEW",
+        "created_at": "2026-05-29 13:34:29.548438"
+    },
+    {
+        "email": "jagrut111@gmail.com",
+        "password": "$2b$12$10sSDNcPofyanBapsWlqSOy3L6/K8QdoJBYwGn0VBipz7dM7pmfqW",
+        "created_at": "2026-05-29 14:32:06.180664"
+    },
+    {
+        "email": "JAGRUT111@GMAIL.COM",
+        "password": "$2b$12$fHyT0Ve51hsrF6hFd08JFe5aF69N2QXxuLxd/dVU0jUE6Iv9D3Cw2",
+        "created_at": "2026-05-30 02:39:14.349450"
+    },
+    {
+        "email": "madhurgajera07@gmail.com",
+        "password": "$2b$12$wLdZNY2ouvtrB72FccPP9u0WH8X9nbUtwflYoMYRxDb2ZJQSEUME6",
+        "created_at": "2026-05-30 12:21:28.521824"
+    }
+]

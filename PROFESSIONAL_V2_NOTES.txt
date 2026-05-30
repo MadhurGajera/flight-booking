@@ -1,0 +1,20 @@
+Professional V2 Upgrade
+
+Preserved:
+- Existing QR code payment flow
+- Existing UI screens
+- Existing receipts
+
+Added:
+- Better session structure
+- Database filename standardization
+- SQLite timeout handling
+- Environment configuration template
+- Professional database schema for users/bookings/payments
+
+Recommended next phase:
+- Mobile OTP
+- Email verification
+- Real flight API search
+- PNR generation
+- Booking history redesign

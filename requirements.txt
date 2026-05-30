@@ -1,0 +1,7 @@
+customtkinter==5.2.2
+mysql-connector-python
+pillow
+bcrypt
+tkcalendar
+qrcode
+amadeus
